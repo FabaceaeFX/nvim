@@ -2,6 +2,8 @@
 
 This file provides guidance to Claude Code (claude.ai/code) when working with code in this repository.
 
+**Global Context**: See `~/.config/CLAUDE_CONTEXT.md` for i3, tmux, and neovim system configuration details.
+
 ## Overview
 
 This is a personal Neovim configuration focused on scientific computing, Quarto documents, and multi-language REPL workflows. It supports Python (ipython), R, and bash code execution via vim-slime integration.

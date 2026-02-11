@@ -1,0 +1,3 @@
+require 'autocommands.remap'
+require 'autocommands.format_on_save'
+require 'autocommands.diagnostics'

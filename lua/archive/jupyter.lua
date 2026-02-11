@@ -1,0 +1,63 @@
+-- return {
+--   {
+--     'GCBallesteros/jupytext.nvim',
+--     opts = {
+--       style = 'markdown', -- # %%
+--       output_extension = 'markdown',
+--       force_ft = 'markdown',
+--       cell_metadata_filter = '-all',
+--       notebook_metadata_filter = '-all',
+--       --      custom_language_formatting = {
+--       --        R = {
+--       --          extension = 'r',
+--       --          style = 'percent',
+--       --          force_ft = 'r',
+--       --        },
+--       --      },
+--     },
+--   },
+--   {
+--     'GCBallesteros/NotebookNavigator.nvim',
+--     keys = {
+--       {
+--         '<leader>jd',
+--         function()
+--           require('notebook-navigator').move_cell 'd'
+--         end,
+--       },
+--       {
+--         '<leader>ju',
+--         function()
+--           require('notebook-navigator').move_cell 'u'
+--         end,
+--       },
+--       { '<leader>jc', "<cmd>lua require('notebook-navigator').run_cell()<cr>" },
+--       { '<leader>jr', "<cmd>lua require('notebook-navigator').run_and_move()<cr>" },
+--     },
+--     dependencies = {
+--       'echasnovski/mini.comment',
+--       -- "akinsho/toggleterm.nvim", -- alternative repl provider
+--       'benlubas/molten-nvim', -- alternative repl provider
+--     },
+--     event = 'VeryLazy',
+--     opts = {
+--       repl_provider = 'molten',
+--       syntax_highlight = true,
+--     },
+--   },
+--   {
+--     'benlubas/molten-nvim',
+--     build = ':UpdateRemotePlugins',
+--     init = function()
+--       -- this is an example, not a default. Please see the readme for more configuration options
+--       vim.g.molten_output_win_max_height = math.huge
+--       vim.g.molten_split_direction = 'right'
+--       vim.g.molten_split_size = 40 -- Width of the right panel (40%)
+--       vim.g.molten_auto_ope_output = false
+--       vim.g.molten_image_provider = 'image.nvim'
+--       vim.g.molten_image_location = 'both' -- or 'virt'
+--       vim.g.molten_virt_text_output = true
+--       -- Remove molten_open_cmd
+--     end,
+--   },
+-- }

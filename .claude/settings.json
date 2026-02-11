@@ -1,0 +1,10 @@
+{
+  "environmentVariables": {
+    "NVIM_CONFIG": "/home/fabaceae/.config/nvim"
+  },
+  "description": "Neovim configuration settings for Claude Code",
+  "notes": [
+    "Add any environment variables that Claude should have access to",
+    "For example: paths to project directories, API keys (read-only), etc."
+  ]
+}
